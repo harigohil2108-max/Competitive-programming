@@ -46,6 +46,7 @@ Author- Hari Gohil
 | [0042-trapping-rain-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0118-pascals-triangle](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -201,9 +202,11 @@ Author- Hari Gohil
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 <!---LeetCode Topics End-->

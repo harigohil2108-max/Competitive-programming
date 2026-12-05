@@ -17,6 +17,7 @@ Author- Hari Gohil
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Stack
 |  |
 | ------- |
@@ -197,4 +198,12 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0011-container-with-most-water) |
+## Backtracking
+|  |
+| ------- |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 <!---LeetCode Topics End-->

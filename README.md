@@ -58,6 +58,7 @@ Author- Hari Gohil
 | [0217-contains-duplicate](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0347-top-k-frequent-elements) |
+| [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
@@ -100,6 +101,7 @@ Author- Hari Gohil
 | [0347-top-k-frequent-elements](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0424-longest-repeating-character-replacement](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
+| [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
 ## Sorting
@@ -175,6 +177,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0238-product-of-array-except-self) |
+| [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Math

@@ -17,6 +17,7 @@ Author- Hari Gohil
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Stack
 |  |
@@ -74,6 +75,7 @@ Author- Hari Gohil
 | [0042-trapping-rain-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Two Pointers
 |  |
 | ------- |

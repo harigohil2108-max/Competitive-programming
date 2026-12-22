@@ -19,6 +19,7 @@ Author- Hari Gohil
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -109,6 +110,7 @@ Author- Hari Gohil
 | [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -120,6 +122,7 @@ Author- Hari Gohil
 | [0242-valid-anagram](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -156,6 +159,7 @@ Author- Hari Gohil
 | [0169-majority-element](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -211,6 +215,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |

@@ -18,6 +18,7 @@ Author- Hari Gohil
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2262-total-appeal-of-a-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
@@ -77,6 +78,7 @@ Author- Hari Gohil
 | [0118-pascals-triangle](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2262-total-appeal-of-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -110,6 +112,7 @@ Author- Hari Gohil
 | [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [0567-permutation-in-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
+| [2262-total-appeal-of-a-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |

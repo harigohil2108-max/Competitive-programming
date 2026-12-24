@@ -224,6 +224,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0967-numbers-with-same-consecutive-differences) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
@@ -234,4 +235,8 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0319-bulb-switcher) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0967-numbers-with-same-consecutive-differences) |
 <!---LeetCode Topics End-->

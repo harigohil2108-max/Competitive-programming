@@ -197,6 +197,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0319-bulb-switcher) |
 ## Newton's Method
 |  |
 | ------- |
@@ -229,4 +230,8 @@ Author- Hari Gohil
 | ------- |
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

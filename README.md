@@ -198,6 +198,7 @@ Author- Hari Gohil
 | ------- |
 | [0069-sqrtx](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0069-sqrtx) |
 | [0319-bulb-switcher](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -230,6 +231,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
+| [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Brainteaser
 |  |
@@ -238,5 +240,10 @@ Author- Hari Gohil
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0967-numbers-with-same-consecutive-differences) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->

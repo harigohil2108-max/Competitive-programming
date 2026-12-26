@@ -70,6 +70,7 @@ Author- Hari Gohil
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2104-sum-of-subarray-ranges](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2104-sum-of-subarray-ranges) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Dynamic Programming
 |  |
@@ -186,6 +187,7 @@ Author- Hari Gohil
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 ## Prefix Sum
 |  |
 | ------- |

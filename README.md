@@ -72,6 +72,7 @@ Author- Hari Gohil
 | [2104-sum-of-subarray-ranges](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2104-sum-of-subarray-ranges) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,6 +97,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -115,6 +117,7 @@ Author- Hari Gohil
 | [0904-fruit-into-baskets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0904-fruit-into-baskets) |
 | [2262-total-appeal-of-a-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -127,6 +130,7 @@ Author- Hari Gohil
 | [0347-top-k-frequent-elements](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |

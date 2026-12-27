@@ -50,6 +50,7 @@ Author- Hari Gohil
 | [0036-valid-sudoku](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0049-group-anagrams) |
+| [0064-minimum-path-sum](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0064-minimum-path-sum) |
 | [0075-sort-colors](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -78,6 +79,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0042-trapping-rain-water) |
+| [0064-minimum-path-sum](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
@@ -220,6 +222,7 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0036-valid-sudoku) |
+| [0064-minimum-path-sum](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0064-minimum-path-sum) |
 ## Monotonic Stack
 |  |
 | ------- |

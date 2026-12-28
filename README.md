@@ -75,6 +75,7 @@ Author- Hari Gohil
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -203,6 +204,7 @@ Author- Hari Gohil
 | [0525-contiguous-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0525-contiguous-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/harigohil2108-max/Competitive-programming/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |

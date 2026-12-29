@@ -74,6 +74,7 @@ Author- Hari Gohil
 | [2104-sum-of-subarray-ranges](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2104-sum-of-subarray-ranges) |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
@@ -85,6 +86,7 @@ Author- Hari Gohil
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/harigohil2108-max/Competitive-programming/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Two Pointers
 |  |
 | ------- |
@@ -247,6 +249,7 @@ Author- Hari Gohil
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Brainteaser
 |  |
 | ------- |
@@ -260,4 +263,16 @@ Author- Hari Gohil
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/harigohil2108-max/Competitive-programming/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->

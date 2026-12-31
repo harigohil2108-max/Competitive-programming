@@ -52,6 +52,7 @@ Author- Hari Gohil
 | [0042-trapping-rain-water](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0049-group-anagrams) |
 | [0064-minimum-path-sum](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -158,6 +159,7 @@ Author- Hari Gohil
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0033-search-in-rotated-sorted-array) |
 | [0069-sqrtx](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0162-find-peak-element) |
@@ -231,6 +233,7 @@ Author- Hari Gohil
 | ------- |
 | [0036-valid-sudoku](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0064-minimum-path-sum) |
+| [0074-search-a-2d-matrix](https://github.com/harigohil2108-max/Competitive-programming/tree/master/0074-search-a-2d-matrix) |
 ## Monotonic Stack
 |  |
 | ------- |
